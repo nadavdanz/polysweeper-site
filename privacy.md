@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Polysweeper Privacy Policy
 
-_Effective date: May 25, 2026._
+_Effective date: May 26, 2026._
 
 Polysweeper ("the app") is a single-player puzzle game published by Nadav Danz ("the developer"). This page describes what the app does and does not collect, and how to contact the developer with questions.
 
@@ -28,7 +28,7 @@ Polysweeper v1.0 ships with **no third-party advertising SDK enabled**. Future v
 
 ## In-app purchases
 
-Polysweeper v1.0 ships with **no active in-app purchases**. The "Remove Ads" entry visible in Settings is a placeholder for a future version. No payment information is collected by the app.
+Polysweeper v1.0 ships with **no in-app purchases**. No payment information is collected by the app.
 
 ## Children's privacy
 
